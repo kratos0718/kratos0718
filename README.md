@@ -106,6 +106,8 @@ Finds the Python bugs that pass code review and fail in production — **100 che
 
 <p align="center"><sub>Also: <a href="https://mark-me-ih3h.vercel.app/"><b>MarkMe</b></a>, attendance with face recognition, geofencing and rotating session keys</sub></p>
 
+<p align="center"><sub>Preparing for placements? <a href="https://github.com/kratos0718/core-cs-interview-prep"><b>500 core CS interview questions</b></a>, free, with explained answers (<a href="https://kratos0718.github.io/core-cs-interview-prep/">read online</a>)</sub></p>
+
 <p align="center"><a href="https://www.abhinavbuilds.online/"><img src="https://img.shields.io/badge/View_more_projects_·_abhinavbuilds.online-8250df?style=flat-square&logo=vercel&logoColor=white" alt="View more projects · abhinavbuilds.online"/></a></p>
 
 ---

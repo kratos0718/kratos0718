@@ -21,7 +21,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kratos0718&label=profile%20views&style=flat-square&color=2dd4bf&labelColor=0d1117" alt="profile views"/>
   &nbsp;
-  <a href="https://www.researchgate.net/profile/Abhinav-Tarigoppula"><img src="https://img.shields.io/badge/IEEE_ISED_2026-accepted-1f6feb?style=flat-square&labelColor=0d1117" alt="IEEE ISED 2026 accepted"/></a>
+  <a href="https://www.researchgate.net/profile/Abhinav-Tarigoppula"><img src="https://img.shields.io/badge/IEEE_ISED_2026-presented-1f6feb?style=flat-square&labelColor=0d1117" alt="IEEE ISED 2026 presented"/></a>
   &nbsp;
   <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-53-2dd4bf?style=flat-square&labelColor=0d1117" alt="53 merged PRs"/></a>
   &nbsp;
@@ -41,7 +41,7 @@ I build LLM agents, the evals that check them, and tools that make AI/ML systems
 - 🤖 built **[AgentDesk](https://github.com/kratos0718/agentdesk)** — multi-agent support assistant with tool calling, cited RAG, guardrails and its own eval set
 - 🔭 built **[DocGuard-VLM](https://github.com/kratos0718/docguard-vlm)** — QLoRA fine-tuned Qwen2-VL for document extraction + forgery detection
 - 🐕 building **codehound** — a static analyzer that finds real bugs in AI codebases
-- 📄 co-author paper **accepted at IEEE ISED 2026**, NIT Warangal
+- 📄 co-author paper **presented at IEEE ISED 2026**, NIT Warangal
 - 🎯 looking for: AI engineer roles working on LLM agents and evaluation
 
 </td>
@@ -60,7 +60,7 @@ Languages    Python · Java · PHP
 Flagship     codehound (104-check AST analyzer)
 Bug classes  async task GC, blocking I/O,
              resource leaks, shared state
-Research     accepted @ IEEE ISED 2026
+Research     presented @ IEEE ISED 2026
 Stack        Python · PyTorch · FastAPI · LLMs
 ```
 
@@ -468,7 +468,7 @@ Papers with Dr. Chandrakanta Mahanty (GITAM) and solo work. *(Full list on [Rese
 - **Merged Open-Source Pull Requests in Python AI/ML and Infrastructure Projects (2026)** (dataset)
   <br/><a href="https://doi.org/10.5281/zenodo.24372797"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24372797.svg" alt="DOI 10.5281/zenodo.24372797"/></a> 51 merged PRs across 37 repositories in 31 organisations
 - **Machine Learning-Based Student Performance Prediction: A Comparative Study Using Ensemble Methods and Explainable AI**
-  <br/><img src="https://img.shields.io/badge/accepted-1a7f37?style=flat-square" alt="accepted"/> 14th International Conference on Intelligent Systems and Embedded Design (**ISED 2026**), NIT Warangal · Publisher: **IEEE**
+  <br/><img src="https://img.shields.io/badge/presented-1a7f37?style=flat-square" alt="presented"/> 14th International Conference on Intelligent Systems and Embedded Design (**ISED 2026**), NIT Warangal · Publisher: **IEEE**
 - **From Compression Ratios to Wall-Clock Gains: A Systems-Level Review of Lightweight Deep Learning Deployment on Edge Hardware**
   <br/><img src="https://img.shields.io/badge/abstract_submitted-0969da?style=flat-square" alt="abstract submitted"/> *Lightweight Deep Learning for Efficient AI*, edited volume · Publisher: **Springer** (Scopus) · first author
 - **Behavior-Driven Adaptive Learning Agents for Personalized Education** — *under review, IEEE*

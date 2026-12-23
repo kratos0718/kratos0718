@@ -72,7 +72,7 @@ Stack        Python · PyTorch · FastAPI · LLMs
 
 ### 🐕 codehound — [github.com/kratos0718/codehound](https://github.com/kratos0718/codehound)
 
-An AST-based Python static analyzer — **104 checks, zero dependencies, CI on Python 3.9–3.12.** Each check is distilled from a real bug found and fixed in a popular open-source project: fire-and-forget tasks that get garbage-collected mid-run, event-loop-blocking calls inside `async` functions, mutable default arguments, unclosed resources, and more. Several of the merged fixes below were surfaced by it. Try it on any GitHub repo or local folder at the [playground](https://kratos0718.github.io/codehound/) — no install needed.
+Finds the Python bugs that pass code review and fail in production — **100 checks, zero dependencies, CI on Python 3.9–3.12.** The first checks came from bugs I fixed by hand in popular open-source projects: fire-and-forget tasks that get garbage-collected mid-run, event-loop-blocking calls inside `async` functions, mutable default arguments, unclosed resources, and more. Several of the merged fixes below were surfaced by it. Try it on any GitHub repo or local folder at the [playground](https://kratos0718.github.io/codehound/) — no install needed.
 
 <a href="https://github.com/kratos0718/codehound"><img src="https://img.shields.io/badge/View_repository-24292f?style=flat-square&logo=github&logoColor=white" alt="View repository"/></a>
 <a href="https://kratos0718.github.io/codehound/"><img src="https://img.shields.io/badge/Try_the_playground-2dd4bf?style=flat-square&logo=vercel&logoColor=black" alt="Try the playground"/></a>

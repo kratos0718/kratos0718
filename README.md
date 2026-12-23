@@ -30,7 +30,7 @@
 
 ---
 
-I build tools that make AI/ML systems more reliable. Most AI demos are slick; most AI in production is messy — I like working in that gap, close enough to the real problem to build something that doesn't fall apart outside a notebook. Author of [codehound](https://github.com/kratos0718/codehound), **53 PRs merged** into AI, Python infrastructure, databases, networking and IoT projects with a combined 400k+ stars.
+I build LLM agents, the evals that check them, and tools that make AI/ML systems more reliable. Most AI demos are slick; most AI in production is messy — I like working in that gap, close enough to the real problem to build something that doesn't fall apart outside a notebook. Author of [codehound](https://github.com/kratos0718/codehound), **53 PRs merged** into AI, Python infrastructure, databases, networking and IoT projects with a combined 400k+ stars.
 
 <table>
 <tr>
@@ -38,12 +38,11 @@ I build tools that make AI/ML systems more reliable. Most AI demos are slick; mo
 
 **Currently**
 
-- 🤖 built **[AgentDesk](https://github.com/kratos0718/agentdesk)** — multi-agent assistant with tool calling, RAG, guardrails and evals
-- 🔭 built **DocGuard-VLM** — QLoRA fine-tuned Qwen2-VL for document extraction + forgery detection
+- 🤖 built **[AgentDesk](https://github.com/kratos0718/agentdesk)** — multi-agent support assistant with tool calling, cited RAG, guardrails and its own eval set
+- 🔭 built **[DocGuard-VLM](https://github.com/kratos0718/docguard-vlm)** — QLoRA fine-tuned Qwen2-VL for document extraction + forgery detection
 - 🐕 building **codehound** — a static analyzer that finds real bugs in AI codebases
 - 📄 co-author paper **accepted at IEEE ISED 2026**, NIT Warangal
-- 🌱 learning: LoRA/PEFT fine-tuning, vision-language models
-- 🎯 targeting AI/ML research roles & a funded MS
+- 🎯 looking for: AI engineer roles working on LLM agents and evaluation
 
 </td>
 <td valign="top">
@@ -52,6 +51,7 @@ I build tools that make AI/ML systems more reliable. Most AI demos are slick; mo
 
 ```text
 Merged PRs   53  ·  32 orgs  ·  400k+ ⭐
+Focus        LLM agents · evals · RAG
 Domains      AI frameworks · message queues · IoT
              test doubles (fake fs, fake Redis)
              databases · build tooling
@@ -61,7 +61,7 @@ Flagship     codehound (104-check AST analyzer)
 Bug classes  async task GC, blocking I/O,
              resource leaks, shared state
 Research     accepted @ IEEE ISED 2026
-Stack        Python · Java · PyTorch · LLMs
+Stack        Python · PyTorch · FastAPI · LLMs
 ```
 
 </td>
@@ -76,6 +76,37 @@ An AST-based Python static analyzer — **104 checks, zero dependencies, CI on P
 
 <a href="https://github.com/kratos0718/codehound"><img src="https://img.shields.io/badge/View_repository-24292f?style=flat-square&logo=github&logoColor=white" alt="View repository"/></a>
 <a href="https://kratos0718.github.io/codehound/"><img src="https://img.shields.io/badge/Try_the_playground-2dd4bf?style=flat-square&logo=vercel&logoColor=black" alt="Try the playground"/></a>
+
+---
+
+### 🚀 Selected projects
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://www.abhinavbuilds.online/projects/agentdesk/"><img src="./assets/agentdesk.svg" width="100%" alt="AgentDesk"/></a><br/>
+<b>AgentDesk</b><br/><sub>Multi-agent support assistant — validated tool calls, cited RAG, injection and PII guardrails, eval harness</sub>
+</td>
+<td width="50%" align="center">
+<a href="https://www.abhinavbuilds.online/projects/docguard-vlm/"><img src="./assets/docguard.svg" width="100%" alt="DocGuard-VLM"/></a><br/>
+<b>DocGuard-VLM</b><br/><sub>QLoRA fine-tuned Qwen2-VL for receipts: valid extraction 25% → 92%, scored against the zero-shot model</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://www.pathforge.online/"><img src="https://raw.githubusercontent.com/kratos0718/portfolio/main/public/logos/projects/pathforge.svg" width="100%"/></a><br/>
+<b>PathForge</b><br/><sub>AI placement-prep platform — RAG over FAISS with a skill-gap scoring layer</sub>
+</td>
+<td width="50%" align="center">
+<a href="https://soulsyncfinal.vercel.app/"><img src="https://raw.githubusercontent.com/kratos0718/portfolio/main/public/logos/projects/soulsync.svg" width="100%"/></a><br/>
+<b>SoulSync</b><br/><sub>Transformer-based emotion classification for mental-health support (SIH 2024)</sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>Also: <a href="https://mark-me-ih3h.vercel.app/"><b>MarkMe</b></a>, attendance with face recognition, geofencing and rotating session keys</sub></p>
+
+<p align="center"><a href="https://www.abhinavbuilds.online/"><img src="https://img.shields.io/badge/View_more_projects_·_abhinavbuilds.online-8250df?style=flat-square&logo=vercel&logoColor=white" alt="View more projects · abhinavbuilds.online"/></a></p>
 
 ---
 
@@ -110,6 +141,53 @@ Real bug fixes across widely-used AI/ML and Python infrastructure repositories. 
 <a href="https://github.com/jax-ml/jax/pull/42430">jax #42430</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
 </td>
 </tr>
+<tr>
+<td valign="top" align="center">
+<img src="https://github.com/pytest-dev.png" width="34"/><br/>
+<b>pyfakefs</b><br/><sub>pytest-dev</sub>
+</td>
+<td valign="top">
+The fake <code>os.rename</code> dropped a trailing separator before checking it, so <code>rename("foo", "bar/")</code> on a regular file silently renamed it where Linux and macOS fail. Now raises the errno each OS raises, verified against the real filesystem on both.<br/>
+<a href="https://github.com/pytest-dev/pyfakefs/pull/1344">pyfakefs #1344</a> · <a href="https://github.com/pytest-dev/pyfakefs/pull/1343">#1343</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
+</td>
+</tr>
+<tr>
+<td valign="top" align="center">
+<img src="https://github.com/MagicStack.png" width="34"/><br/>
+<b>asyncpg</b><br/><sub>PostgreSQL driver · 8k⭐</sub>
+</td>
+<td valign="top">
+<code>Connection.query_logger()</code> removed its logger only when the block exited cleanly, so an exception inside it left the logger attached and logging every later query on that connection.<br/>
+<a href="https://github.com/MagicStack/asyncpg/pull/1373">asyncpg #1373</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
+</td>
+</tr>
+<tr>
+<td valign="top" align="center">
+<img src="https://github.com/pydantic.png" width="34"/><br/>
+<b>pydantic · black</b><br/><sub>29k⭐ · 42k⭐</sub>
+</td>
+<td valign="top">
+A bare <code>isinstance(...)</code> statement in pydantic's decorator collection that checked the wrong variable and discarded its result, turned into a real invariant. And two grammar-file handles in black's <code>blib2to3</code> converter that were opened and never closed — <b>found by codehound</b>.<br/>
+<a href="https://github.com/pydantic/pydantic/pull/13858">pydantic #13858</a> · <a href="https://github.com/psf/black/pull/5432">black #5432</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
+</td>
+</tr>
+<tr>
+<td valign="top" align="center">
+<img src="https://github.com/secdev.png" width="34"/><br/>
+<b>scapy · pymodbus</b><br/><sub>12.6k⭐ · 2.8k⭐</sub>
+</td>
+<td valign="top">
+In <b>pymodbus</b>, every device identity shared one class-level dict, so creating any identity changed what a running Modbus server reported. The maintainer merged it within the hour: <i>"one that have been on my list for a long time"</i>. In <b>scapy</b>, a missing <code>tcpreplay</code> surfaced as an <code>UnboundLocalError</code> instead of scapy's own "is it installed?" message.<br/>
+<a href="https://github.com/pymodbus-dev/pymodbus/pull/3036">pymodbus #3036</a> · <a href="https://github.com/secdev/scapy/pull/5204">scapy #5204</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>All the other merged work, by project</b></summary>
+<br/>
+
+<table>
 <tr>
 <td valign="top" width="150" align="center">
 <img src="https://github.com/GoogleCloudPlatform.png" width="34"/><br/>
@@ -194,16 +272,6 @@ The vector store's expired-batch cleanup ran as a bare <code>asyncio.create_task
 </tr>
 <tr>
 <td valign="top" align="center">
-<img src="https://github.com/pytest-dev.png" width="34"/><br/>
-<b>pyfakefs</b><br/><sub>pytest-dev</sub>
-</td>
-<td valign="top">
-The fake <code>os.rename</code> dropped a trailing separator before checking it, so <code>rename("foo", "bar/")</code> on a regular file silently renamed it where Linux and macOS fail. Now raises the errno each OS raises, verified against the real filesystem on both.<br/>
-<a href="https://github.com/pytest-dev/pyfakefs/pull/1344">pyfakefs #1344</a> · <a href="https://github.com/pytest-dev/pyfakefs/pull/1343">#1343</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
-</td>
-</tr>
-<tr>
-<td valign="top" align="center">
 <img src="https://github.com/prowler-cloud.png" width="34"/><br/>
 <b>prowler</b><br/><sub>14k⭐</sub>
 </td>
@@ -284,16 +352,6 @@ Eight merges, all reviewed by @auvipy. In kombu, the SQS, Azure Storage Queues, 
 </tr>
 <tr>
 <td valign="top" align="center">
-<img src="https://github.com/MagicStack.png" width="34"/><br/>
-<b>asyncpg</b><br/><sub>PostgreSQL driver · 8k⭐</sub>
-</td>
-<td valign="top">
-<code>Connection.query_logger()</code> removed its logger only when the block exited cleanly, so an exception inside it left the logger attached and logging every later query on that connection.<br/>
-<a href="https://github.com/MagicStack/asyncpg/pull/1373">asyncpg #1373</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
-</td>
-</tr>
-<tr>
-<td valign="top" align="center">
 <img src="https://github.com/cunla.png" width="34"/><br/>
 <b>fakeredis</b><br/><sub>in-memory Redis for tests</sub>
 </td>
@@ -320,26 +378,6 @@ The 9P server kept its fid table and inode map at class level, so two servers in
 <td valign="top">
 When <code>os.pipe()</code> failed in <code>Popen._launch</code>, for example when the parent ran out of file descriptors, the cleanup raised <code>UnboundLocalError</code> and hid the real <code>OSError</code>. Reproduced without mocks by lowering <code>RLIMIT_NOFILE</code>.<br/>
 <a href="https://github.com/joblib/loky/pull/668">loky #668</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
-</td>
-</tr>
-<tr>
-<td valign="top" align="center">
-<img src="https://github.com/pydantic.png" width="34"/><br/>
-<b>pydantic · black</b><br/><sub>29k⭐ · 42k⭐</sub>
-</td>
-<td valign="top">
-A bare <code>isinstance(...)</code> statement in pydantic's decorator collection that checked the wrong variable and discarded its result, turned into a real invariant. And two grammar-file handles in black's <code>blib2to3</code> converter that were opened and never closed — <b>found by codehound</b>.<br/>
-<a href="https://github.com/pydantic/pydantic/pull/13858">pydantic #13858</a> · <a href="https://github.com/psf/black/pull/5432">black #5432</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
-</td>
-</tr>
-<tr>
-<td valign="top" align="center">
-<img src="https://github.com/secdev.png" width="34"/><br/>
-<b>scapy · pymodbus</b><br/><sub>12.6k⭐ · 2.8k⭐</sub>
-</td>
-<td valign="top">
-In <b>pymodbus</b>, every device identity shared one class-level dict, so creating any identity changed what a running Modbus server reported. The maintainer merged it within the hour: <i>"one that have been on my list for a long time"</i>. In <b>scapy</b>, a missing <code>tcpreplay</code> surfaced as an <code>UnboundLocalError</code> instead of scapy's own "is it installed?" message.<br/>
-<a href="https://github.com/pymodbus-dev/pymodbus/pull/3036">pymodbus #3036</a> · <a href="https://github.com/secdev/scapy/pull/5204">scapy #5204</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
 </td>
 </tr>
 <tr>
@@ -383,6 +421,8 @@ Two memories whose opening lines matched derived the same filename, and the seco
 </td>
 </tr>
 </table>
+
+</details>
 
 <sub><b>53 PRs merged</b> · <b>32 organizations</b> · <b>400k+ combined stars</b> — all reviewed and merged by core maintainers.</sub>
 
@@ -438,42 +478,13 @@ Papers with Dr. Chandrakanta Mahanty (GITAM) and solo work. *(Full list on [Rese
 
 ---
 
-### 🚀 Selected projects
-
-<table>
-<tr>
-<td width="50%" align="center">
-<a href="https://www.pathforge.online/"><img src="https://raw.githubusercontent.com/kratos0718/portfolio/main/public/logos/projects/pathforge.svg" width="100%"/></a><br/>
-<b>PathForge</b><br/><sub>AI placement-prep platform — RAG over FAISS with a skill-gap scoring layer</sub>
-</td>
-<td width="50%" align="center">
-<a href="https://mark-me-ih3h.vercel.app/"><img src="https://raw.githubusercontent.com/kratos0718/portfolio/main/public/logos/projects/markme.svg" width="100%"/></a><br/>
-<b>MarkMe</b><br/><sub>Attendance — face recognition + GPS geo-fencing + rotating session keys</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-<a href="https://soulsyncfinal.vercel.app/"><img src="https://raw.githubusercontent.com/kratos0718/portfolio/main/public/logos/projects/soulsync.svg" width="100%"/></a><br/>
-<b>SoulSync</b><br/><sub>Transformer-based emotion classification for mental-health support (SIH 2024)</sub>
-</td>
-<td width="50%" align="center">
-<a href="https://www.abhinavbuilds.online/projects/docguard-vlm/"><img src="./assets/docguard.svg" width="100%" alt="DocGuard-VLM"/></a><br/>
-<b>DocGuard-VLM</b><br/><sub>QLoRA fine-tuned Qwen2-VL for document extraction and forgery detection</sub>
-</td>
-</tr>
-</table>
-
-<p align="center"><a href="https://www.abhinavbuilds.online/"><img src="https://img.shields.io/badge/View_more_projects_·_abhinavbuilds.online-8250df?style=flat-square&logo=vercel&logoColor=white" alt="View more projects · abhinavbuilds.online"/></a></p>
-
----
-
 ### 🛠 Tech
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,pytorch,tensorflow,sklearn,opencv,fastapi,react,docker,postgres,git&theme=dark" alt="tech stack" />
 </p>
 
-<sub>Python · Java · PyTorch · TensorFlow · scikit-learn · OpenCV · LangChain · FastAPI · React/Node · PostgreSQL · Docker · Git</sub>
+<sub><b>LLM</b>: tool calling · RAG · evals · guardrails · LangChain · LangGraph · FAISS<br/><b>ML</b>: PyTorch · PEFT / QLoRA · TensorFlow · scikit-learn · OpenCV<br/><b>Engineering</b>: Python · Java · FastAPI · React / Node · PostgreSQL · Docker · Git</sub>
 
 ---
 

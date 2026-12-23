@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  🟢 <b>Open to AI engineer roles</b> — internships now, full-time from 2027 · remote or on-site · <a href="mailto:abhinaaavvv07187@gmail.com">get in touch</a>
+  🟢 <b>Open to AI engineer roles</b> — internships now, full-time from 2027 · remote (India, UTC+5:30) or on-site · <a href="mailto:abhinaaavvv07187@gmail.com">get in touch</a>
 </p>
 
 <p align="center">
@@ -457,8 +457,8 @@ Papers with Dr. Chandrakanta Mahanty (GITAM) and solo work. *(Full list on [Rese
 <b>SoulSync</b><br/><sub>Transformer-based emotion classification for mental-health support (SIH 2024)</sub>
 </td>
 <td width="50%" align="center">
-<a href="https://github.com/kratos0718"><img src="https://raw.githubusercontent.com/kratos0718/portfolio/main/public/logos/projects/papermind.svg" width="100%"/></a><br/>
-<b>PaperMind</b><br/><sub>RAG arXiv explainer with streaming responses & D3.js knowledge graphs</sub>
+<a href="https://www.abhinavbuilds.online/projects/docguard-vlm/"><img src="./assets/docguard.svg" width="100%" alt="DocGuard-VLM"/></a><br/>
+<b>DocGuard-VLM</b><br/><sub>QLoRA fine-tuned Qwen2-VL for document extraction and forgery detection</sub>
 </td>
 </tr>
 </table>

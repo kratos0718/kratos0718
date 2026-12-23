@@ -57,7 +57,7 @@ Domains      AI frameworks · message queues · IoT
              databases · build tooling
              network security · data pipelines
 Languages    Python · Java · PHP
-Flagship     codehound (104-check AST analyzer)
+Flagship     codehound (100-check AST analyzer)
 Bug classes  async task GC, blocking I/O,
              resource leaks, shared state
 Research     presented @ IEEE ISED 2026

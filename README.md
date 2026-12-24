@@ -23,14 +23,14 @@
   &nbsp;
   <a href="https://www.researchgate.net/profile/Abhinav-Tarigoppula"><img src="https://img.shields.io/badge/IEEE_ISED_2026-presented-1f6feb?style=flat-square&labelColor=0d1117" alt="IEEE ISED 2026 presented"/></a>
   &nbsp;
-  <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-53-2dd4bf?style=flat-square&labelColor=0d1117" alt="53 merged PRs"/></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-55-2dd4bf?style=flat-square&labelColor=0d1117" alt="55 merged PRs"/></a>
   &nbsp;
   <a href="https://github.com/kratos0718?tab=achievements"><img src="https://img.shields.io/badge/GitHub_achievements-6-a371f7?style=flat-square&labelColor=0d1117" alt="6 GitHub achievements"/></a>
 </p>
 
 ---
 
-I build LLM agents, the evals that check them, and tools that make AI/ML systems more reliable. Most AI demos are slick; most AI in production is messy — I like working in that gap, close enough to the real problem to build something that doesn't fall apart outside a notebook. Author of [codehound](https://github.com/kratos0718/codehound), **53 PRs merged** into AI, Python infrastructure, databases, networking and IoT projects with a combined 400k+ stars.
+I build LLM agents, the evals that check them, and tools that make AI/ML systems more reliable. Most AI demos are slick; most AI in production is messy — I like working in that gap, close enough to the real problem to build something that doesn't fall apart outside a notebook. Author of [codehound](https://github.com/kratos0718/codehound), **55 PRs merged** into AI, Python infrastructure, databases, networking and IoT projects with a combined 400k+ stars.
 
 <table>
 <tr>
@@ -38,7 +38,7 @@ I build LLM agents, the evals that check them, and tools that make AI/ML systems
 
 **Currently**
 
-- 🤖 built **[AgentDesk](https://github.com/kratos0718/agentdesk)** — multi-agent support assistant with tool calling, cited RAG, guardrails and its own eval set
+- 🤖 built **[AgentDesk](https://github.com/kratos0718/agentdesk)** — multi-agent support assistant with tool calling, cited RAG, guardrails and its own eval set · **[try to break it in your browser](https://kratos0718.github.io/agentdesk/)**
 - 🔭 built **[DocGuard-VLM](https://github.com/kratos0718/docguard-vlm)** — QLoRA fine-tuned Qwen2-VL for document extraction + forgery detection
 - 🐕 building **codehound** — a static analyzer that finds real bugs in AI codebases
 - 📄 co-author paper **presented at IEEE ISED 2026**, NIT Warangal
@@ -50,7 +50,7 @@ I build LLM agents, the evals that check them, and tools that make AI/ML systems
 **At a glance**
 
 ```text
-Merged PRs   53  ·  32 orgs  ·  400k+ ⭐
+Merged PRs   55  ·  33 orgs  ·  400k+ ⭐
 Focus        LLM agents · evals · RAG
 Domains      AI frameworks · message queues · IoT
              test doubles (fake fs, fake Redis)
@@ -85,7 +85,7 @@ Finds the Python bugs that pass code review and fail in production — **100 che
 <tr>
 <td width="50%" align="center">
 <a href="https://www.abhinavbuilds.online/projects/agentdesk/"><img src="./assets/agentdesk.svg" width="100%" alt="AgentDesk"/></a><br/>
-<b>AgentDesk</b><br/><sub>Multi-agent support assistant — validated tool calls, cited RAG, injection and PII guardrails, eval harness</sub>
+<b>AgentDesk</b><br/><sub>Multi-agent support assistant — validated tool calls, cited RAG, injection and PII guardrails, eval harness<br/><a href="https://kratos0718.github.io/agentdesk/"><b>Play the hijacked AI and try to steal a refund</b></a></sub>
 </td>
 <td width="50%" align="center">
 <a href="https://www.abhinavbuilds.online/projects/docguard-vlm/"><img src="./assets/docguard.svg" width="100%" alt="DocGuard-VLM"/></a><br/>
@@ -117,8 +117,8 @@ Finds the Python bugs that pass code review and fail in production — **100 che
 Real bug fixes across widely-used AI/ML and Python infrastructure repositories. One change shipped in a HuggingFace production release; one came from a founder's invitation to contribute (Future AGI).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Merged_PRs-53-1a7f37?style=for-the-badge&logo=git&logoColor=white" alt="53 merged PRs"/>
-  <img src="https://img.shields.io/badge/Organizations-32-0969da?style=for-the-badge&logo=github&logoColor=white" alt="32 organizations"/>
+  <img src="https://img.shields.io/badge/Merged_PRs-55-1a7f37?style=for-the-badge&logo=git&logoColor=white" alt="55 merged PRs"/>
+  <img src="https://img.shields.io/badge/Organizations-33-0969da?style=for-the-badge&logo=github&logoColor=white" alt="33 organizations"/>
   <img src="https://img.shields.io/badge/Combined_stars-400k+-e3b341?style=for-the-badge&logo=starship&logoColor=white" alt="400k+ combined stars"/>
   <img src="https://img.shields.io/badge/Shipped_in-huggingface__hub_v1.17.0-ffce3a?style=for-the-badge&logo=huggingface&logoColor=black" alt="shipped in huggingface_hub v1.17.0"/>
 </p>
@@ -141,6 +141,15 @@ Real bug fixes across widely-used AI/ML and Python infrastructure repositories. 
 <td valign="top">
 <code>jax.random.choice</code> dropped every non-sampled dimension when asked for zero samples, so <code>choice(key, a, shape=(0,), axis=1)</code> on a 3×4 array returned <code>(0,)</code> where NumPy returns <code>(3, 0)</code>. The output shape is now computed once for both paths, and the existing NumPy-comparison test covers empty shapes.<br/>
 <a href="https://github.com/jax-ml/jax/pull/42430">jax #42430</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
+</td>
+</tr>
+<tr>
+<td valign="top" align="center">
+<b>mssql_mcp_server</b><br/><sub>SQL Server for AI agents</sub>
+</td>
+<td valign="top">
+One slow database query made the whole MCP server stop answering. The database work now runs in a thread. In a test with a query that hung for 4 seconds, listing the tools went from 7.7&nbsp;s to 3&nbsp;ms.<br/>
+<a href="https://github.com/RichardHan/mssql_mcp_server/pull/51">mssql_mcp_server #51</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
 </td>
 </tr>
 <tr>
@@ -338,8 +347,8 @@ Blocking <code>time.sleep</code> in async <code>wait_for_weaviate</code> — <b>
 <b>Apache Maven</b><br/><sub>build tooling, Java</sub>
 </td>
 <td valign="top">
-Four merges, all reviewed by @elharo. A test in the source plugin that asserted on the wrong path so it could never fail. A deprecated Maven&nbsp;2 constant in the help plugin — the issue proposed replacing it with <code>null</code>, which would have emptied the metaversion and broken two-part coordinates, so the value stayed and the first tests for that method came with it. And a hash analyzer that computed and cached a jar's SHA-1 correctly but returned the stale <code>null</code> local instead of the new value, so every first-time lookup behaved as if the file couldn't be hashed. And the source plugin's <code>aggregate</code> goal, which silently did nothing on a non-POM project, now fails with a message naming the project and its packaging.<br/>
-<a href="https://github.com/apache/maven-source-plugin/pull/318">maven-source-plugin #318</a> · <a href="https://github.com/apache/maven-help-plugin/pull/424">maven-help-plugin #424</a> · <a href="https://github.com/apache/maven-shared-jar/pull/165">maven-shared-jar #165</a> · <a href="https://github.com/apache/maven-source-plugin/pull/320">maven-source-plugin #320</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
+Five merges. A test in the source plugin that asserted on the wrong path so it could never fail. A deprecated Maven&nbsp;2 constant in the help plugin — the issue proposed replacing it with <code>null</code>, which would have emptied the metaversion and broken two-part coordinates, so the value stayed and the first tests for that method came with it. And a hash analyzer that computed and cached a jar's SHA-1 correctly but returned the stale <code>null</code> local instead of the new value, so every first-time lookup behaved as if the file couldn't be hashed. And the source plugin's <code>aggregate</code> goal, which silently did nothing on a non-POM project, now fails with a message naming the project and its packaging. The fifth closes a jar file that stayed open when the analyzer's constructor failed partway.<br/>
+<a href="https://github.com/apache/maven-source-plugin/pull/318">maven-source-plugin #318</a> · <a href="https://github.com/apache/maven-help-plugin/pull/424">maven-help-plugin #424</a> · <a href="https://github.com/apache/maven-shared-jar/pull/165">maven-shared-jar #165</a> · <a href="https://github.com/apache/maven-source-plugin/pull/320">maven-source-plugin #320</a> · <a href="https://github.com/apache/maven-shared-jar/pull/166">maven-shared-jar #166</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
 </td>
 </tr>
 <tr>
@@ -426,10 +435,10 @@ Two memories whose opening lines matched derived the same filename, and the seco
 
 </details>
 
-<sub><b>53 PRs merged</b> · <b>32 organizations</b> · <b>400k+ combined stars</b> — all reviewed and merged by core maintainers.</sub>
+<sub><b>55 PRs merged</b> · <b>33 organizations</b> · <b>400k+ combined stars</b> — all reviewed and merged by core maintainers.</sub>
 
 <p>
-  <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/View_all_53_merged_PRs-1a7f37?style=flat-square&logo=github&logoColor=white" alt="View all 53 merged PRs"/></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/View_all_55_merged_PRs-1a7f37?style=flat-square&logo=github&logoColor=white" alt="View all 55 merged PRs"/></a>
   <a href="https://github.com/kratos0718/open-source-contributions"><img src="https://img.shields.io/badge/Full_contribution_list-8250df?style=flat-square&logo=github&logoColor=white" alt="Full contribution list"/></a>
   <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/View_open_PRs-0969da?style=flat-square&logo=github&logoColor=white" alt="View open PRs"/></a>
 </p>
@@ -438,21 +447,17 @@ Two memories whose opening lines matched derived the same filename, and the seco
 
 <p>
   <a href="https://github.com/run-llama/llama_index/pulls?q=is%3Apr+author%3Akratos0718+is%3Aopen"><img src="https://img.shields.io/badge/LlamaIndex-session_leak·shared_state-8250df?style=flat-square" alt="llama_index"/></a>
-  <a href="https://github.com/BerriAI/litellm/pull/41582"><img src="https://img.shields.io/badge/litellm-Router_memory_leak-1a7f37?style=flat-square" alt="litellm"/></a>
   <a href="https://github.com/shap/shap/pull/5184"><img src="https://img.shields.io/badge/SHAP-style_context_restore-ff0d57?style=flat-square" alt="shap"/></a>
   <a href="https://github.com/pyg-team/pytorch_geometric/pull/10832"><img src="https://img.shields.io/badge/PyG-per--instance_explainer_state-3C2179?style=flat-square&logo=pytorch&logoColor=white" alt="pytorch_geometric"/></a>
   <a href="https://github.com/Lightning-AI/torchmetrics/pull/3520"><img src="https://img.shields.io/badge/torchmetrics-ranking_loss_ties-792EE5?style=flat-square&logo=lightning&logoColor=white" alt="torchmetrics"/></a>
   <a href="https://github.com/meta-pytorch/torchtune/pull/2964"><img src="https://img.shields.io/badge/torchtune-rank--zero_logging-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="torchtune"/></a>
   <a href="https://github.com/jax-ml/jax/pull/42553"><img src="https://img.shields.io/badge/JAX-zero--size_linalg-4285F4?style=flat-square&logo=google&logoColor=white" alt="JAX"/></a>
-  <a href="https://github.com/apache/maven-shared-jar/pull/166"><img src="https://img.shields.io/badge/Apache_Maven-approved-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Apache Maven"/></a>
   <a href="https://github.com/paramiko/paramiko/pull/2694"><img src="https://img.shields.io/badge/paramiko-socket_leak-3572A5?style=flat-square&logo=python&logoColor=white" alt="paramiko"/></a>
   <a href="https://github.com/arrow-py/arrow/pull/1361"><img src="https://img.shields.io/badge/arrow-ReDoS_in_timestamp_parsing-cf222e?style=flat-square" alt="arrow"/></a>
-  <a href="https://github.com/pygments/pygments/pull/3324"><img src="https://img.shields.io/badge/pygments-regex_backtracking-cf222e?style=flat-square" alt="pygments"/></a>
   <a href="https://github.com/valkey-io/valkey-py/pull/340"><img src="https://img.shields.io/badge/valkey--py-pipeline_connection_leak-DC382D?style=flat-square" alt="valkey-py"/></a>
   <a href="https://github.com/aio-libs/aiokafka/pull/1190"><img src="https://img.shields.io/badge/aiokafka-fetch_context_leak-3572A5?style=flat-square&logo=apachekafka&logoColor=white" alt="aiokafka"/></a>
   <a href="https://github.com/microsoft/autogen/pull/7825"><img src="https://img.shields.io/badge/Microsoft_autogen-task_GC-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="autogen"/></a>
   <a href="https://github.com/dask/dask/pull/12482"><img src="https://img.shields.io/badge/Dask-extension_dtype-FDA061?style=flat-square" alt="dask"/></a>
-  <a href="https://github.com/agentscope-ai/agentscope-java/pull/2543"><img src="https://img.shields.io/badge/AgentScope_Java-shared_SkillBox-b07219?style=flat-square&logo=openjdk&logoColor=white" alt="agentscope-java"/></a>
 </p>
 
 ---

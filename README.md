@@ -18,55 +18,13 @@
   <a href="mailto:abhinaaavvv07187@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kratos0718&label=profile%20views&style=flat-square&color=2dd4bf&labelColor=0d1117" alt="profile views"/>
-  &nbsp;
-  <a href="https://www.researchgate.net/profile/Abhinav-Tarigoppula"><img src="https://img.shields.io/badge/IEEE_ISED_2026-presented-1f6feb?style=flat-square&labelColor=0d1117" alt="IEEE ISED 2026 presented"/></a>
-  &nbsp;
-  <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/merged_PRs-55-2dd4bf?style=flat-square&labelColor=0d1117" alt="55 merged PRs"/></a>
-  &nbsp;
-  <a href="https://github.com/kratos0718?tab=achievements"><img src="https://img.shields.io/badge/GitHub_achievements-6-a371f7?style=flat-square&labelColor=0d1117" alt="6 GitHub achievements"/></a>
-</p>
+I build LLM agents, the tests that check them, and tools that catch bugs in the libraries they run on.
 
----
-
-I build LLM agents, the evals that check them, and tools that make AI/ML systems more reliable. Most AI demos are slick; most AI in production is messy — I like working in that gap, close enough to the real problem to build something that doesn't fall apart outside a notebook. Author of [codehound](https://github.com/kratos0718/codehound), **55 PRs merged** into AI, Python infrastructure, databases, networking and IoT projects with a combined 400k+ stars.
-
-<table>
-<tr>
-<td valign="top" width="52%">
-
-**Currently**
-
-- 🤖 built **[AgentDesk](https://github.com/kratos0718/agentdesk)** — multi-agent support assistant with tool calling, cited RAG, guardrails and its own eval set · **[try to break it in your browser](https://kratos0718.github.io/agentdesk/)**
-- 🔭 built **[DocGuard-VLM](https://github.com/kratos0718/docguard-vlm)** — QLoRA fine-tuned Qwen2-VL for document extraction + forgery detection
-- 🐕 building **codehound** — a static analyzer that finds real bugs in AI codebases
-- 📄 co-author paper **presented at IEEE ISED 2026**, NIT Warangal
-- 🎯 looking for: AI engineer roles working on LLM agents and evaluation
-
-</td>
-<td valign="top">
-
-**At a glance**
-
-```text
-Merged PRs   55  ·  33 orgs  ·  400k+ ⭐
-Focus        LLM agents · evals · RAG
-Domains      AI frameworks · message queues · IoT
-             test doubles (fake fs, fake Redis)
-             databases · build tooling
-             network security · data pipelines
-Languages    Python · Java · PHP
-Flagship     codehound (100-check AST analyzer)
-Bug classes  async task GC, blocking I/O,
-             resource leaks, shared state
-Research     presented @ IEEE ISED 2026
-Stack        Python · PyTorch · FastAPI · LLMs
-```
-
-</td>
-</tr>
-</table>
+- **[AgentDesk](https://github.com/kratos0718/agentdesk)**: a support agent whose refund rules live in code, so they hold even when the model is hijacked. [Play the hijacked AI and try to steal a refund](https://kratos0718.github.io/agentdesk/).
+- **[MCP async study](https://github.com/kratos0718/mcp-async-study)**: I checked 134 popular Python projects that give tools to AI agents. In at least 24, one slow call can freeze the whole server.
+- **[codehound](https://github.com/kratos0718/codehound)**: finds the Python bugs that pass code review and fail in production. [Try it in your browser](https://kratos0718.github.io/codehound/).
+- **Open source**: [56 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged+-user%3Akratos0718&type=pullrequests) in 34 organisations, including JAX, Uber's causalml, pydantic, Black, asyncpg and Celery.
+- **Research**: co-author of a paper presented at IEEE ISED 2026, NIT Warangal.
 
 ---
 
@@ -98,13 +56,13 @@ Finds the Python bugs that pass code review and fail in production — **100 che
 <b>PathForge</b><br/><sub>AI placement-prep platform — RAG over FAISS with a skill-gap scoring layer</sub>
 </td>
 <td width="50%" align="center">
-<a href="https://soulsyncfinal.vercel.app/"><img src="https://raw.githubusercontent.com/kratos0718/portfolio/main/public/logos/projects/soulsync.svg" width="100%"/></a><br/>
-<b>SoulSync</b><br/><sub>Transformer-based emotion classification for mental-health support (SIH 2024)</sub>
+<a href="https://www.abhinavbuilds.online/writing/async-mcp-tools-freeze-servers/"><img src="./assets/mcp-study.svg" width="100%" alt="MCP async study"/></a><br/>
+<b>MCP async study</b><br/><sub>134 popular Python projects checked, with a scanner you can run on your own server</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><sub>Also: <a href="https://mark-me-ih3h.vercel.app/"><b>MarkMe</b></a>, attendance with face recognition, geofencing and rotating session keys</sub></p>
+<p align="center"><sub>Also: <a href="https://mark-me-ih3h.vercel.app/"><b>MarkMe</b></a>, classroom attendance with a location check and session keys · <a href="https://soulsyncfinal.vercel.app/"><b>SoulSync</b></a>, emotion classification for mental-health support (SIH 2024)</sub></p>
 
 <p align="center"><sub>Preparing for placements? <a href="https://github.com/kratos0718/core-cs-interview-prep"><b>500 core CS interview questions</b></a>, free, with explained answers (<a href="https://kratos0718.github.io/core-cs-interview-prep/">read online</a>)</sub></p>
 
@@ -116,22 +74,6 @@ Finds the Python bugs that pass code review and fail in production — **100 che
 
 Real bug fixes across widely-used AI/ML and Python infrastructure repositories. One change shipped in a HuggingFace production release; one came from a founder's invitation to contribute (Future AGI).
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Merged_PRs-55-1a7f37?style=for-the-badge&logo=git&logoColor=white" alt="55 merged PRs"/>
-  <img src="https://img.shields.io/badge/Organizations-33-0969da?style=for-the-badge&logo=github&logoColor=white" alt="33 organizations"/>
-  <img src="https://img.shields.io/badge/Combined_stars-400k+-e3b341?style=for-the-badge&logo=starship&logoColor=white" alt="400k+ combined stars"/>
-  <img src="https://img.shields.io/badge/Shipped_in-huggingface__hub_v1.17.0-ffce3a?style=for-the-badge&logo=huggingface&logoColor=black" alt="shipped in huggingface_hub v1.17.0"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/async_event--loop_blocking-8250df?style=flat-square" alt=""/>
-  <img src="https://img.shields.io/badge/fire--and--forget_task_GC-8250df?style=flat-square" alt=""/>
-  <img src="https://img.shields.io/badge/resource_leaks-8250df?style=flat-square" alt=""/>
-  <img src="https://img.shields.io/badge/mutable_defaults_(B006)-8250df?style=flat-square" alt=""/>
-  <img src="https://img.shields.io/badge/timestamp_precision_(Java)-cf222e?style=flat-square" alt=""/>
-  <img src="https://img.shields.io/badge/SNMP_index_decoding-cf222e?style=flat-square" alt=""/>
-</p>
-
 <table>
 <tr>
 <td valign="top" width="150" align="center">
@@ -141,6 +83,16 @@ Real bug fixes across widely-used AI/ML and Python infrastructure repositories. 
 <td valign="top">
 <code>jax.random.choice</code> dropped every non-sampled dimension when asked for zero samples, so <code>choice(key, a, shape=(0,), axis=1)</code> on a 3×4 array returned <code>(0,)</code> where NumPy returns <code>(3, 0)</code>. The output shape is now computed once for both paths, and the existing NumPy-comparison test covers empty shapes.<br/>
 <a href="https://github.com/jax-ml/jax/pull/42430">jax #42430</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
+</td>
+</tr>
+<tr>
+<td valign="top" align="center">
+<img src="https://github.com/uber.png" width="34"/><br/>
+<b>causalml</b><br/><sub>Uber · 6k⭐</sub>
+</td>
+<td valign="top">
+Asking a causal forest for its outcomes once changed every later prediction. In the example I reported, the effect of a treatment read as about 10 when the true value was 1, with no error shown. The forest now goes back to its earlier state after the call, with a test for one and two treatments.<br/>
+<a href="https://github.com/uber/causalml/pull/1155">causalml #1155</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
 </td>
 </tr>
 <tr>
@@ -182,6 +134,13 @@ A bare <code>isinstance(...)</code> statement in pydantic's decorator collection
 <a href="https://github.com/pydantic/pydantic/pull/13858">pydantic #13858</a> · <a href="https://github.com/psf/black/pull/5432">black #5432</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
 </td>
 </tr>
+</table>
+
+<details>
+<summary><b>All the other merged work, by project</b></summary>
+<br/>
+
+<table>
 <tr>
 <td valign="top" align="center">
 <img src="https://github.com/secdev.png" width="34"/><br/>
@@ -192,13 +151,6 @@ In <b>pymodbus</b>, every device identity shared one class-level dict, so creati
 <a href="https://github.com/pymodbus-dev/pymodbus/pull/3036">pymodbus #3036</a> · <a href="https://github.com/secdev/scapy/pull/5204">scapy #5204</a> · <img src="https://img.shields.io/badge/merged-1a7f37?style=flat-square&logo=github&logoColor=white" alt="merged"/>
 </td>
 </tr>
-</table>
-
-<details>
-<summary><b>All the other merged work, by project</b></summary>
-<br/>
-
-<table>
 <tr>
 <td valign="top" width="150" align="center">
 <img src="https://github.com/GoogleCloudPlatform.png" width="34"/><br/>
@@ -435,15 +387,17 @@ Two memories whose opening lines matched derived the same filename, and the seco
 
 </details>
 
-<sub><b>55 PRs merged</b> · <b>33 organizations</b> · <b>400k+ combined stars</b> — all reviewed and merged by core maintainers.</sub>
+<sub><b>56 merged</b> · <b>34 organisations</b> · all reviewed and merged by the maintainers.</sub>
 
 <p>
-  <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/View_all_55_merged_PRs-1a7f37?style=flat-square&logo=github&logoColor=white" alt="View all 55 merged PRs"/></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/View_all_56_merged_PRs-1a7f37?style=flat-square&logo=github&logoColor=white" alt="View all 56 merged PRs"/></a>
   <a href="https://github.com/kratos0718/open-source-contributions"><img src="https://img.shields.io/badge/Full_contribution_list-8250df?style=flat-square&logo=github&logoColor=white" alt="Full contribution list"/></a>
   <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/View_open_PRs-0969da?style=flat-square&logo=github&logoColor=white" alt="View open PRs"/></a>
 </p>
 
-**Currently under review:**
+<details>
+<summary><b>Waiting for review</b></summary>
+<br/>
 
 <p>
   <a href="https://github.com/run-llama/llama_index/pulls?q=is%3Apr+author%3Akratos0718+is%3Aopen"><img src="https://img.shields.io/badge/LlamaIndex-session_leak·shared_state-8250df?style=flat-square" alt="llama_index"/></a>
@@ -460,26 +414,35 @@ Two memories whose opening lines matched derived the same filename, and the seco
   <a href="https://github.com/dask/dask/pull/12482"><img src="https://img.shields.io/badge/Dask-extension_dtype-FDA061?style=flat-square" alt="dask"/></a>
 </p>
 
+</details>
+
 ---
 
 ### 📄 Research
 
 Papers with Dr. Chandrakanta Mahanty (GITAM) and solo work. *(Full list on [ResearchGate](https://www.researchgate.net/profile/Abhinav-Tarigoppula))*
 
+- **Machine Learning-Based Student Performance Prediction: A Comparative Study Using Ensemble Methods and Explainable AI**
+  <br/><img src="https://img.shields.io/badge/presented-1a7f37?style=flat-square" alt="presented"/> 14th International Conference on Intelligent Systems and Embedded Design (**ISED 2026**), NIT Warangal · Publisher: **IEEE**
 - **Async Landmines in the AI Stack: An AST-Based Empirical Study of Concurrency and Resource-Management Defects in Popular Python AI/ML Frameworks** (sole author)
   <br/><a href="https://doi.org/10.5281/zenodo.24367554"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24367554.svg" alt="DOI 10.5281/zenodo.24367554"/></a> Preprint · 1,377 defects across 29 frameworks; maintainers confirmed 11 of 12 reviewed fixes
+
+<details>
+<summary><b>More papers, reports and data</b></summary>
+<br/>
+
 - **Five Recurring Defect Patterns in Python AI Infrastructure: Lessons from 51 Merged Upstream Fixes** (sole author)
   <br/><a href="https://doi.org/10.5281/zenodo.24372911"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24372911.svg" alt="DOI 10.5281/zenodo.24372911"/></a> Technical note · blocked event loops, happy-path-only cleanup, shared state, fire-and-forget tasks, empty inputs
 - **Identical Seeds, Coupled Splits: A Post-Mortem on Robustness Evaluation in LoRA Fine-Tuning of Qwen2-VL-2B** (sole author)
   <br/><a href="https://doi.org/10.5281/zenodo.24372913"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24372913.svg" alt="DOI 10.5281/zenodo.24372913"/></a> Technical report · how identical confusion matrices exposed a seeding bug in DocGuard-VLM's evaluation
 - **Merged Open-Source Pull Requests in Python AI/ML and Infrastructure Projects (2026)** (dataset)
   <br/><a href="https://doi.org/10.5281/zenodo.24372797"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24372797.svg" alt="DOI 10.5281/zenodo.24372797"/></a> 51 merged PRs across 37 repositories in 31 organisations
-- **Machine Learning-Based Student Performance Prediction: A Comparative Study Using Ensemble Methods and Explainable AI**
-  <br/><img src="https://img.shields.io/badge/presented-1a7f37?style=flat-square" alt="presented"/> 14th International Conference on Intelligent Systems and Embedded Design (**ISED 2026**), NIT Warangal · Publisher: **IEEE**
 - **From Compression Ratios to Wall-Clock Gains: A Systems-Level Review of Lightweight Deep Learning Deployment on Edge Hardware**
   <br/><img src="https://img.shields.io/badge/abstract_submitted-0969da?style=flat-square" alt="abstract submitted"/> *Lightweight Deep Learning for Efficient AI*, edited volume · Publisher: **Springer** (Scopus) · first author
 - **Behavior-Driven Adaptive Learning Agents for Personalized Education** — *under review, IEEE*
 - **HAPS: Hybrid AI Proctoring (dual-stream CNNs + YOLO)** — *preprint*
+
+</details>
 
 <a href="https://www.researchgate.net/profile/Abhinav-Tarigoppula"><img src="https://img.shields.io/badge/View_full_publication_list-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="View full publication list"/></a> <a href="https://scholar.google.com/citations?user=2LcRmRcAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
 
@@ -495,9 +458,12 @@ Papers with Dr. Chandrakanta Mahanty (GITAM) and solo work. *(Full list on [Rese
 
 ---
 
+<details>
+<summary><b>GitHub activity</b></summary>
+<br/>
+
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=kratos0718&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true"/>
 <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kratos0718&layout=compact&langs_count=6&theme=github_dark&hide_border=true"/>
 <br/>
 <img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=kratos0718&theme=github-dark-blue&hide_border=true&background=0D1117"/>
@@ -510,3 +476,5 @@ Papers with Dr. Chandrakanta Mahanty (GITAM) and solo work. *(Full list on [Rese
 </picture>
 
 </div>
+
+</details>

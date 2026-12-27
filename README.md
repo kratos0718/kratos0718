@@ -20,7 +20,7 @@
 
 I build LLM agents, the tests that check them, and tools that catch bugs in the libraries they run on.
 
-- **[AgentDesk](https://github.com/kratos0718/agentdesk)**: a support agent whose refund rules live in code, so they hold even when the model is hijacked. [Play the hijacked AI and try to steal a refund](https://kratos0718.github.io/agentdesk/).
+- **[AgentDesk](https://github.com/kratos0718/agentdesk)**: a support agent whose refund rules live in code, so they hold even when the model is hijacked. I attacked it with [2,000 generated plans](https://github.com/kratos0718/agentdesk/blob/main/evals/hostile_report.md): 297 did harm before the fix, none do now. [Play the hijacked AI and try to steal a refund](https://kratos0718.github.io/agentdesk/).
 - **[MCP async study](https://github.com/kratos0718/mcp-async-study)**: I checked 134 popular Python projects that give tools to AI agents. In at least 24, one slow call can freeze the whole server.
 - **[codehound](https://github.com/kratos0718/codehound)**: finds the Python bugs that pass code review and fail in production. [Try it in your browser](https://kratos0718.github.io/codehound/).
 - **Open source**: [56 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged+-user%3Akratos0718&type=pullrequests) in 34 organisations, including JAX, Uber's causalml, pydantic, Black, asyncpg and Celery.

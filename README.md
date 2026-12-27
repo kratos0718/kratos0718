@@ -464,8 +464,6 @@ Papers with Dr. Chandrakanta Mahanty (GITAM) and solo work. *(Full list on [Rese
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kratos0718&layout=compact&langs_count=6&theme=github_dark&hide_border=true"/>
-<br/>
 <img height="150" src="https://github-readme-streak-stats.herokuapp.com/?user=kratos0718&theme=github-dark-blue&hide_border=true&background=0D1117"/>
 
 <br/><br/>

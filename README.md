@@ -23,6 +23,7 @@ I build LLM agents, the tests that check them, and tools that catch bugs in the 
 - **[AgentDesk](https://github.com/kratos0718/agentdesk)**: a support agent whose refund rules live in code, so they hold even when the model is hijacked. I attacked it with [2,000 generated plans](https://github.com/kratos0718/agentdesk/blob/main/evals/hostile_report.md): 297 did harm before the fix, none do now. [Play the hijacked AI and try to steal a refund](https://kratos0718.github.io/agentdesk/).
 - **[MCP async study](https://github.com/kratos0718/mcp-async-study)**: I checked 134 popular Python projects that give tools to AI agents. In at least 24, one slow call can freeze the whole server.
 - **[DayAhead India](https://github.com/kratos0718/dayahead-india)**: corrects eight weather models for 24 Indian airports. In a 2026 test with the rules written first, its forecast of the day's high was off by 0.79 °C on average, against 1.15 °C for the best single model. [See tomorrow's forecast](https://kratos0718.github.io/dayahead-india/) or [test your own](https://github.com/kratos0718/dayahead-india#beat-it).
+- **[Whence](https://github.com/kratos0718/whence)**: a Python debugger with no AI inside. Click a wrong number in the output and it follows the value back to the lines that produced it. [Try it in your browser](https://kratos0718.github.io/whence/).
 - **[codehound](https://github.com/kratos0718/codehound)**: finds the Python bugs that pass code review and fail in production. [Try it in your browser](https://kratos0718.github.io/codehound/).
 - **Open source**: [58 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged+-user%3Akratos0718&type=pullrequests) in 36 organisations, including JAX, Uber's causalml, pydantic, Black, asyncpg and Celery.
 - **Research**: co-author of a paper presented at IEEE ISED 2026, NIT Warangal.
@@ -63,7 +64,7 @@ Finds the Python bugs that pass code review and fail in production — **100 che
 </tr>
 </table>
 
-<p align="center"><sub>Also: <a href="https://mark-me-ih3h.vercel.app/"><b>MarkMe</b></a>, classroom attendance with a location check and session keys · <a href="https://soulsyncfinal.vercel.app/"><b>SoulSync</b></a>, emotion classification for mental-health support (SIH 2024)</sub></p>
+<p align="center"><sub>Also: <a href="https://github.com/kratos0718/MarkMe"><b>MarkMe</b></a>, classroom attendance with a location check and session keys · <a href="https://github.com/kratos0718/SoulSync"><b>SoulSync</b></a>, mental-health self-assessments and a support chat (SIH 2024)</sub></p>
 
 <p align="center"><sub>Preparing for placements? <a href="https://github.com/kratos0718/core-cs-interview-prep"><b>500 core CS interview questions</b></a>, free, with explained answers (<a href="https://kratos0718.github.io/core-cs-interview-prep/">read online</a>)</sub></p>
 

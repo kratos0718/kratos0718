@@ -24,7 +24,7 @@ I build LLM agents, the tests that check them, and tools that catch bugs in the 
 - **[MCP async study](https://github.com/kratos0718/mcp-async-study)**: I checked 134 popular Python projects that give tools to AI agents. In at least 24, one slow call can freeze the whole server.
 - **[DayAhead India](https://github.com/kratos0718/dayahead-india)**: corrects eight weather models for 24 Indian airports. In a 2026 test with the rules written first, its forecast of the day's high was off by 0.79 °C on average, against 1.15 °C for the best single model. [See tomorrow's forecast](https://kratos0718.github.io/dayahead-india/) or [test your own](https://github.com/kratos0718/dayahead-india#beat-it).
 - **[codehound](https://github.com/kratos0718/codehound)**: finds the Python bugs that pass code review and fail in production. [Try it in your browser](https://kratos0718.github.io/codehound/).
-- **Open source**: [56 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged+-user%3Akratos0718&type=pullrequests) in 34 organisations, including JAX, Uber's causalml, pydantic, Black, asyncpg and Celery.
+- **Open source**: [58 merged pull requests](https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged+-user%3Akratos0718&type=pullrequests) in 36 organisations, including JAX, Uber's causalml, pydantic, Black, asyncpg and Celery.
 - **Research**: co-author of a paper presented at IEEE ISED 2026, NIT Warangal.
 
 ---
@@ -388,10 +388,10 @@ Two memories whose opening lines matched derived the same filename, and the seco
 
 </details>
 
-<sub><b>56 merged</b> · <b>34 organisations</b> · all reviewed and merged by the maintainers.</sub>
+<sub><b>58 merged</b> · <b>36 organisations</b> · all reviewed and merged by the maintainers.</sub>
 
 <p>
-  <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/View_all_56_merged_PRs-1a7f37?style=flat-square&logo=github&logoColor=white" alt="View all 56 merged PRs"/></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/View_all_58_merged_PRs-1a7f37?style=flat-square&logo=github&logoColor=white" alt="View all 58 merged PRs"/></a>
   <a href="https://github.com/kratos0718/open-source-contributions"><img src="https://img.shields.io/badge/Full_contribution_list-8250df?style=flat-square&logo=github&logoColor=white" alt="Full contribution list"/></a>
   <a href="https://github.com/search?q=is%3Apr+author%3Akratos0718+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/View_open_PRs-0969da?style=flat-square&logo=github&logoColor=white" alt="View open PRs"/></a>
 </p>
